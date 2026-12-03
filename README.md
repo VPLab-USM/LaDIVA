@@ -61,7 +61,7 @@ The model is described in [Weerathunge et al. (2022)](https://doi.org/10.1371/jo
 
    * **Somatosensory Feedback Gain:** Set to 0 and not modified.
 
-   ![FBgainsom](https://user-images.githubusercontent.com/13642912/142690309-c609400c-872a-4d79-9f197908b06f.JPG)
+   ![FBgainsom](https://user-images.githubusercontent.com/13642912/142690309-c609400c-872a-4bd0-94d3-9f197908b06f.JPG)
 
    * **Feedforward Learning Rate:** Modify to fit auditory adaptive experimental data.
 
