@@ -2,9 +2,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.1371%2Fjournal.pcbi.1010159-blue)](https://doi.org/10.1371/journal.pcbi.1010159)
 
-LaDIVA is a neurocomputational model that combines the DIVA model of speech motor control with an extended body-cover model (Zañartu et al., 2014) for laryngeal motor control.
-
-The model is described in [Weerathunge et al. (2022)](https://doi.org/10.1371/journal.pcbi.1010159).
+LaDIVA [(Weerathunge et al., 2022)](https://doi.org/10.1371/journal.pcbi.1010159) is a neurocomputational model that combines the DIVA model of speech motor control with an extended body-cover model (ext-BCM) of the vocal folds [(Zañartu et al., 2014)](https://doi.org/10.1121/1.4901714) for laryngeal motor control.
 
 ## Installation
 
